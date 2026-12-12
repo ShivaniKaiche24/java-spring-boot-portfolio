@@ -1,0 +1,96 @@
+0:08:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+0:08:30 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+0:08:30 Microsoft.Shutdown.TabStripModel.CloseTabs
+0:08:30 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+0:08:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+0:08:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+0:08:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+0:08:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+0:08:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+0:08:30 Tab7 RenderProcessGone
+0:08:30 Microsoft.UnloadController.ClearUnloadState
+0:08:30 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:08:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:08:30 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:08:30 Microsoft.UnloadController.ClearUnloadState
+0:08:30 Browser7 Close Tab7 at 0
+0:08:30 Microsoft.Shutdown.OnWindowClosing
+0:08:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:08:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:08:30 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:08:30 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:08:30 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:08:30 Widget Closed: WebView2MinimalFrame
+0:08:30 Microsoft.UnloadController.TabStripEmpty
+0:08:30 Widget Closed: WebView2MinimalFrame
+0:08:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:08:30 Microsoft.Shutdown.OnWindowClosing
+0:08:30 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:08:30 Microsoft.Browser_Removed
+0:08:30 Widget Closed: WebView2MinimalFrame
+0:08:35 Microsoft.BrowserList.AddBrowser
+0:08:35 Browser11 Insert active Tab11 at 0
+0:08:35 Tab11 StartNav45 #auto_toplevel
+0:08:35 Tab11 StartNav46 #typed
+0:08:35 Tab11 FinishNav45
+0:08:35 Tab11 StartNav47 #typed
+0:08:35 Tab11 PageLoad
+0:08:35 Tab11 FinishNav46
+0:08:35 Tab11 PageLoad
+0:08:35 Tab11 FinishNav47
+0:08:35 Tab11 PageLoad
+0:08:40 Microsoft.Shutdown.OnWindowClosing
+0:08:40 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:08:40 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+0:08:40 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+0:08:40 Microsoft.Shutdown.TabStripModel.CloseTabs
+0:08:40 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+0:08:40 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+0:08:40 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+0:08:40 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+0:08:40 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+0:08:40 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+0:08:40 Tab11 RenderProcessGone
+0:08:40 Microsoft.UnloadController.ClearUnloadState
+0:08:40 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:08:40 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:08:40 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:08:40 Microsoft.UnloadController.ClearUnloadState
+0:08:40 Browser11 Close Tab11 at 0
+0:08:40 Microsoft.Shutdown.OnWindowClosing
+0:08:40 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:08:40 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:08:40 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:08:40 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:08:40 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:08:40 Widget Closed: WebView2MinimalFrame
+0:08:40 Microsoft.UnloadController.TabStripEmpty
+0:08:40 Widget Closed: WebView2MinimalFrame
+0:08:40 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:08:40 Microsoft.Shutdown.OnWindowClosing
+0:08:40 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:08:40 Microsoft.Browser_Removed
+0:08:40 Widget Closed: WebView2MinimalFrame
+0:09:00 Memory Pressure: Moderate
+0:09:10 Memory Pressure: Moderate
+0:09:20 Memory Pressure: Moderate
+0:09:30 Memory Pressure: Moderate
+0:09:40 Memory Pressure: Moderate
+0:09:50 Memory Pressure: Moderate
+0:10:00 Memory Pressure: Moderate
+0:10:10 Memory Pressure: Moderate
+0:10:20 Memory Pressure: Moderate
+0:10:30 Memory Pressure: Moderate
+0:10:40 Memory Pressure: Moderate
+0:10:50 Memory Pressure: Moderate
+0:11:00 Memory Pressure: Moderate
+0:11:10 Memory Pressure: Moderate
+0:11:20 Memory Pressure: Moderate
+0:11:30 Memory Pressure: Moderate
+0:11:40 Memory Pressure: Moderate
+0:11:50 Memory Pressure: Moderate
+0:12:00 Memory Pressure: Moderate
+0:12:10 Memory Pressure: Moderate
+0:12:20 Memory Pressure: Moderate
+0:12:30 Memory Pressure: Moderate
+0:12:33 Microsoft.Shutdown.OnWindowClosing

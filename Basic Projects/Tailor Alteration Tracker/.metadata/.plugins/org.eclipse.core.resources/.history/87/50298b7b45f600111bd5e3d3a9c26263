@@ -1,0 +1,9 @@
+package com.app.service;
+
+import com.app.model.Customer;
+
+public interface ICustomerService {
+
+	// create customer 
+	Customer createCustomer(Customer request);
+}
