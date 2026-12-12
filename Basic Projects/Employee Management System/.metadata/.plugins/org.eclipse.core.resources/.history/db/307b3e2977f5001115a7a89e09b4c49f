@@ -1,0 +1,5 @@
+package com.emp.exception_handling;
+
+public class ResourceNotFoundException {
+
+}

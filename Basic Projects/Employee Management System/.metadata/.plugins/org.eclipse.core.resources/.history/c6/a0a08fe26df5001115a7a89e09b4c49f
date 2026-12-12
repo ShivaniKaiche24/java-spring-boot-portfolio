@@ -1,0 +1,16 @@
+package com.emp.service;
+
+import java.util.List;
+
+import com.emp.model.Employee;
+
+public interface IEmployeeService {
+
+	// get all employees
+	List<Employee> getAllEmps();
+	
+	//Add new Employees
+	List <Employee> addEmps(Employee emp);
+	
+	
+}
