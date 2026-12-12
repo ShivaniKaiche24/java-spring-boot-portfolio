@@ -1,0 +1,19 @@
+package com.controller;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.service.BlogPostService;
+
+@RestController
+@RequestMapping("/api/post")
+public class BlogPostController {
+
+	private BlogPostService blogpostservice;
+	
+	
+	// create a new posts
+	@PostMapping
+	List <Posts> createPost()
+}

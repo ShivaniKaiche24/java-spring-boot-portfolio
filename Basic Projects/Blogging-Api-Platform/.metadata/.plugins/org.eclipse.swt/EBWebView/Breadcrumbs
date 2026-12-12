@@ -1,0 +1,77 @@
+2:21:52 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+2:21:52 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+2:21:52 Microsoft.Shutdown.TabStripModel.CloseTabs
+2:21:52 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+2:21:52 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+2:21:52 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+2:21:52 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+2:21:52 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+2:21:52 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+2:21:52 Tab85 RenderProcessGone
+2:21:52 Microsoft.UnloadController.ClearUnloadState
+2:21:52 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+2:21:52 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+2:21:52 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+2:21:52 Microsoft.UnloadController.ClearUnloadState
+2:21:52 Browser85 Close Tab85 at 0
+2:21:52 Microsoft.Shutdown.OnWindowClosing
+2:21:52 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+2:21:52 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:21:52 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+2:21:52 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+2:21:52 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+2:21:52 Widget Closed: WebView2MinimalFrame
+2:21:52 Microsoft.UnloadController.TabStripEmpty
+2:21:52 Widget Closed: WebView2MinimalFrame
+2:21:52 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:21:52 Microsoft.Shutdown.OnWindowClosing
+2:21:52 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+2:21:52 Microsoft.Browser_Removed
+2:21:52 Widget Closed: WebView2MinimalFrame
+2:21:58 Memory Pressure: Moderate
+2:22:08 Memory Pressure: Moderate
+2:22:15 Microsoft.BrowserList.AddBrowser
+2:22:15 Browser86 Insert active Tab86 at 0
+2:22:15 Tab86 StartNav303 #auto_toplevel
+2:22:15 Tab86 StartNav304 #typed
+2:22:15 Tab86 FinishNav303
+2:22:15 Tab86 PageLoad
+2:22:15 Tab86 FinishNav304
+2:22:15 Tab86 PageLoad
+2:22:17 Tab86 StartNav305 #typed
+2:22:17 Tab86 FinishNav305
+2:22:17 Tab86 PageLoad
+2:22:18 Memory Pressure: Moderate
+2:22:28 Memory Pressure: Moderate
+2:22:30 Tab86 StartNav306 #typed
+2:22:30 Tab86 FinishNav306
+2:22:30 Tab86 PageLoad
+2:22:38 Memory Pressure: Moderate
+2:22:48 Memory Pressure: Moderate
+2:22:58 Memory Pressure: Moderate
+2:23:08 Memory Pressure: Moderate
+2:23:18 Memory Pressure: Moderate
+2:23:28 Memory Pressure: Moderate
+2:23:38 Memory Pressure: Moderate
+2:23:48 Memory Pressure: Moderate
+2:23:58 Memory Pressure: Moderate
+2:24:02 Tab86 StartNav307 #typed
+2:24:02 Tab86 FinishNav307
+2:24:02 Tab86 PageLoad
+2:24:08 Memory Pressure: Moderate
+2:24:18 Memory Pressure: Moderate
+2:24:28 Memory Pressure: Moderate
+2:24:38 Memory Pressure: Moderate
+2:24:48 Memory Pressure: Moderate
+2:24:58 Memory Pressure: Moderate
+2:25:08 Memory Pressure: Moderate
+2:25:18 Memory Pressure: Moderate
+2:25:28 Memory Pressure: Moderate
+2:25:38 Memory Pressure: Moderate
+2:25:48 Memory Pressure: Moderate
+2:25:58 Memory Pressure: Moderate
+2:26:08 Memory Pressure: Moderate
+2:26:18 Memory Pressure: Moderate
+2:26:25 Memory Pressure: None
+2:26:29 Memory Pressure: Moderate
+2:26:35 Memory Pressure: None

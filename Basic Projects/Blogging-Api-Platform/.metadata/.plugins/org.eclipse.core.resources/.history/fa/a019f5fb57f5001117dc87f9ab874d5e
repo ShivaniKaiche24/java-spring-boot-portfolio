@@ -1,0 +1,18 @@
+package com.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.model.Posts;
+import com.repository.BlogPostRepository;
+
+public class BlogPostService {
+
+	@Autowired
+	 BlogPostRepository blogpostrepo;
+	
+	// create a new Post 
+	public Posts createNewPost(Posts post) {
+	  return blogpostrepo.save(post);
+	}
+	
+}

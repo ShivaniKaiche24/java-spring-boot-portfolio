@@ -1,0 +1,20 @@
+package com.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.posts.Posts;
+import com.repo.Post_Repo;
+
+@Service
+public class PostServiceImplementation implements PostServiceInterface {
+
+	@Autowired
+	private Post_Repo repo ;
+	
+	
+	public Posts createNewBlogPost(Post_Rep repo) {
+	
+	};
+	
+}

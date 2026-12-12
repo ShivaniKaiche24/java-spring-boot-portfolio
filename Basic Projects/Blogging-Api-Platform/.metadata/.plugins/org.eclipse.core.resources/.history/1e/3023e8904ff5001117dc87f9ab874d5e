@@ -1,0 +1,15 @@
+package com.posts;
+
+import java.time.LocalDateTime;
+
+public class Posts {
+
+	
+	private int id ;
+	private String title;
+	private String content;
+	private String category;
+	private Tag tags;
+	private LocalDateTime createdAt;
+	private LocalDateTime updatedAt;
+}

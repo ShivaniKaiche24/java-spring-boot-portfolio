@@ -1,0 +1,9 @@
+package com.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.posts.Posts;
+
+public interface Post_Repo extends JpaRepository<Integer,Posts> {
+
+}

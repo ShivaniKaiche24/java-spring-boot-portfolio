@@ -1,0 +1,12 @@
+package com.service;
+
+import java.util.List;
+
+import com.model.Posts;
+
+public interface IPostService {
+
+	// create a new blog post
+	Posts addBlogPost(Posts post);
+	
+}

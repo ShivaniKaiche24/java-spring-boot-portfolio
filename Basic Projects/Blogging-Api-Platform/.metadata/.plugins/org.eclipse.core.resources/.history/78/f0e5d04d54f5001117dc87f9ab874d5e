@@ -1,0 +1,7 @@
+package com.posts;
+
+public enum Tag {
+
+	Tech,
+	Programming
+}

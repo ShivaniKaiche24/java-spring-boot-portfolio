@@ -1,0 +1,15 @@
+package com.service;
+
+import com.model.Posts;
+import com.repository.BlogPostRepository;
+
+public class BlogPostService {
+
+	private final BlogPostRepository blogpostrepo;
+	
+	
+	public Posts createNewPost(Posts post) {
+	  return blogpostrepo.save(post);
+	}
+	
+}

@@ -1,0 +1,22 @@
+package com.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import com.model.Posts;
+import com.repository.BlogPostRepository;
+
+@Service
+@Transactional
+public class BlogPostService {
+
+	@Autowired
+	 BlogPostRepository blogpostrepo;
+	
+	// create a new Post 
+	public Posts createNewPost(Posts post) {
+	  return blogpostrepo.save(post);
+	}
+	
+}

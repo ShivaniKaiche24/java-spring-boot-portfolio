@@ -1,0 +1,8 @@
+package com.service;
+
+import com.posts.Posts;
+
+public interface PostServiceInterface {
+
+	public Posts createNewBlogPost();
+}
