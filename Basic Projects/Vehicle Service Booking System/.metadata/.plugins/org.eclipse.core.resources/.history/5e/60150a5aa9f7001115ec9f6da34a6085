@@ -1,0 +1,8 @@
+package com.app.expection_handling;
+
+public class ResourceNOtFoundException extends RuntimeException{
+
+	public ResourceNOtFoundException(String msg) {
+		super(msg);
+	}
+}

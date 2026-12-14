@@ -1,0 +1,25 @@
+package com.app.service;
+
+import java.util.List;
+
+import com.app.model.ServiceBooking;
+
+public interface IServiceBooking {
+
+	// 	Create a booking
+	ServiceBooking createBookings(ServiceBooking book);
+	
+	//  Get all bookings
+	List<ServiceBooking> getAllBooking();
+	
+	// 	Get booking by ID
+	ServiceBooking getBookingById(Long id);
+	
+	// Get vehicle service history
+	ServiceBooking getVehicleById(String vehicleNum);
+	
+	// Get Booking by status
+		ServiceBooking getBookingStatus(String status);
+		
+	
+}

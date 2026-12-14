@@ -1,0 +1,9 @@
+package com.app.service;
+
+import com.app.model.ServiceBooking;
+
+public interface IServiceBooking {
+
+	// 	Create a booking
+	ServiceBooking createBookings(ServiceBooking book);
+}
