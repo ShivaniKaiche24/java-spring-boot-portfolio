@@ -1,0 +1,5 @@
+package com.app.exception_handling;
+
+public class ResourceNotFoundException {
+
+}

@@ -1,0 +1,9 @@
+package com.app.service;
+
+import com.app.model.Employee;
+
+public interface IEmployee {
+
+	// add a employee
+	Employee addEmp(Employee emp);
+}
