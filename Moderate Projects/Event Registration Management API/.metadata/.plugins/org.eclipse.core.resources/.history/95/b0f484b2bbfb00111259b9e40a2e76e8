@@ -1,0 +1,36 @@
+package com.app.model;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+public class EventRegistration {
+
+	private Integer id;
+	
+	private String fisrtName;
+	
+	private String lastName;
+	
+	private String email;
+	
+	private String contactNumber;
+	
+	private String eventName;
+	
+	private EventType eventType;
+	
+	private LocalDate eventDate;
+	
+	private BigDecimal registrationFee;
+	
+	private PaymentStatus paymentStatus;
+	
+	private RegistrationStatus registrationStatus;
+	
+	private LocalDateTime createdAt;
+	
+	private LocalDateTime updatedAt;
+	
+	
+}

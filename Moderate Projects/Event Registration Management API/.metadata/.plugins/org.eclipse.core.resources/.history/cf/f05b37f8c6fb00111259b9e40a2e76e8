@@ -1,0 +1,11 @@
+package com.app.service;
+
+import com.app.dto.EventRequestDTO;
+import com.app.dto.EventResponseDTO;
+
+public interface IEventResgistration {
+
+	// add new participant 
+	EventResponseDTO addParticipant(EventRequestDTO requestdto);
+		
+}

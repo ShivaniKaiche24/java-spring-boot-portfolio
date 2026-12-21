@@ -1,0 +1,76 @@
+package com.app.service;
+
+
+import java.time.LocalDateTime;
+import java.util.List;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import com.app.dto.EventRequestDTO;
+import com.app.dto.EventResponseDTO;
+import com.app.exception_handling.ResourceNotFoundException;
+import com.app.model.EventRegistration;
+import com.app.repository.EventRegistrationRepository;
+
+@Service
+@Transactional
+public class EventRegisrtrationImpl implements IEventResgistration {
+
+	@Autowired
+	private EventRegistrationRepository eventRepo;
+	
+	@Autowired
+	private ModelMapper mapper;
+	
+	
+	
+	@Override
+	public EventResponseDTO addParticipant(EventRequestDTO requestdto) {
+		// DTO(Request)----> entity
+		EventRegistration event = mapper.map(requestdto,EventRegistration.class );
+		event.setUpdatedAt(null);
+		// Entity--->DTO(Response)
+		EventRegistration savedEvent=eventRepo.save(event);
+		return mapper.map(savedEvent, EventResponseDTO.class);
+	}
+
+
+
+	@Override
+	public List<EventResponseDTO> getAllParticipant() {
+		
+		return eventRepo.findAll()
+				.stream()
+				.map(event->mapper.map(event, EventResponseDTO.class))
+				.toList();
+	}
+
+
+
+	@Override
+	public EventResponseDTO getById(Integer id) {
+		
+		EventRegistration event=eventRepo.findById(id).orElseThrow(()-> new ResourceNotFoundException ("Invalid Participant Id :"+id));
+		return mapper.map(event, EventResponseDTO.class);
+	}
+
+
+
+	@Override
+	public EventResponseDTO updateParticipant(EventRequestDTO requestdto, Integer id) {
+		
+		EventRegistration event=eventRepo.findById(id).orElseThrow(()-> new ResourceNotFoundException ("Invalid Participant Id :"+id));
+		event.setCreatedAt(null);
+		// Map request DTO into existing Entity
+		mapper.map(requestdto, event);
+		
+		// saved Update Details in Entity
+		EventRegistration updateEvent = eventRepo.save(event);
+		
+		return mapper.map(updateEvent, EventResponseDTO.class);
+	}
+
+}

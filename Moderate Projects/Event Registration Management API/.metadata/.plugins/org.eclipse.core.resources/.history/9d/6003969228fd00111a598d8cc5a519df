@@ -1,0 +1,35 @@
+package com.app.service;
+
+import java.util.List;
+
+import com.app.dto.EventRequestDTO;
+import com.app.dto.EventResponseDTO;
+import com.app.model.PaymentStatus;
+import com.app.model.RegistrationStatus;
+
+public interface IEventResgistration {
+
+	// add new participant 
+	EventResponseDTO addParticipant(EventRequestDTO requestdto);
+	
+	// get all participant
+	List<EventResponseDTO> getAllParticipant();
+		
+	// get Participant by ID
+	EventResponseDTO getById(Integer id);
+	
+	// Update Registration
+	EventResponseDTO updateParticipant(EventRequestDTO requestdto , Integer id);
+	
+	// Delete registrartion
+	String deleteParticipantById(Integer id);
+	
+	// update payment status
+	EventResponseDTO updatePaymentStatus(Integer id, PaymentStatus paymentStatus);
+	
+	// update Registration status
+		EventResponseDTO updateRegistrationStatus(Integer id, RegistrationStatus regStatus );
+
+	// update Participant Image	
+	  EventResponseDTO updateImage(Integer id, String imageName);
+}

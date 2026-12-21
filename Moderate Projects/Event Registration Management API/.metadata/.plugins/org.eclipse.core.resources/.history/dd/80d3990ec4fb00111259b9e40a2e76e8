@@ -1,0 +1,9 @@
+package com.app.controller;
+
+import com.app.dto.EventRequestDTO;
+import com.app.dto.EventResponseDTO;
+
+public class EventRegistrationController {
+
+	
+}

@@ -1,0 +1,53 @@
+package com.app.dto;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
+
+import com.app.model.EventType;
+import com.app.model.PaymentStatus;
+import com.app.model.RegistrationStatus;
+import lombok.Getter;
+import lombok.Setter;
+import lombok.ToString;
+
+@Getter
+@Setter
+@ToString
+
+public class EventRequestDTO {
+
+	
+	private Integer id;
+	
+	
+	private String fisrtName;
+	
+	
+	private String lastName;
+	
+	
+	private String email;
+	
+	
+	private String contactNumber;
+	
+	
+	private String eventName;
+	
+	
+	private EventType eventType;
+	
+	 
+	private LocalDate eventDate;
+	
+	
+	private BigDecimal registrationFee;
+	
+	
+	
+	
+}
